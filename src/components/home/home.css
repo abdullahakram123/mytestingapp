@@ -1,0 +1,442 @@
+.body{
+    overflow-x:hidden;
+}
+.home-body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x:none ;
+    
+}
+.home-img{
+    width: 625px;
+    height: 480px;
+}
+.home-body{
+    display: flex;
+    gap: 10px;
+    position: absolute;
+    z-index: -1;
+    top: 190px;
+}
+.paragrphs{
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+.we{
+    font-size: 45px;
+    font-weight: 650;
+}
+.digital{
+    font-size: 45px;
+    font-weight: 650;
+    color: #0796d6;
+}
+.wel{
+    font-size: 33px;
+    font-weight: 650;
+    color: #0796d6;
+    margin-bottom: 20px;
+}
+.two-par{
+    display: flex;
+    flex-direction: column;
+}
+.par-bottom{
+    border-bottom:2px solid #0796d6;
+    width: 100%;
+    padding-right: 70px;
+}
+.right-content{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.message{
+    position: relative;
+    top: 50px;
+    left: 40vw;
+    padding: 8px 18px 8px 18px;
+    color: white;
+    background-color: #0796d6;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+}
+.message:hover{
+    transform: scale(1.2);
+    transition: 2s;
+}
+/* services */
+.Services-body2{
+    position: absolute;
+    top: 700px;
+    z-index: -1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    gap: 30px;
+    width: 100%;
+    margin-bottom: 100px;
+}
+/* About Us */
+.about-body2{
+    position: absolute;
+    top: 360vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    z-index: -1;
+}
+/* portfolio */
+.portfolio-body2{
+    position:absolute;
+    top:470vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    z-index: -1;
+}
+/* map */
+.map-body{
+    position: absolute;
+    top: 820vh;
+    z-index: -1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    gap: 50px;
+    margin-left: 100px;
+}
+.map-head{
+    text-align: center;
+    margin-left: 120px;
+}
+span{
+    color: #0796d6;
+}
+.map-h1{
+    font-size: 30px;
+}
+.map-h2{
+    color: #0796d6;
+    font-size: 30px;
+}
+.map-left{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.phone-envelope{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 150px;
+}
+.phone{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.envelope{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.phone-icon{
+    font-size: 30px;
+    color: #0796d6;
+}
+.envelope-icon{
+    font-size: 30px;
+    color: #0796d6;
+}
+.phone-numbers{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.phone-numbers h5{
+    font-size: 16px;
+    font-weight: bold;
+}
+.envelope h5{
+    font-size: 16px;
+    font-weight: bold;
+}
+.map-inner{
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+.map-right{
+    border-top: 8px solid #0796d6;
+    border-bottom:16px solid #0796d6 ;
+    border-radius: 14px;
+    box-shadow: 2px 2px 8px #0796d6;
+    padding: 30px 40px 50px;
+    width: 23vw;
+}
+.form{
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+}
+.name{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.name label{
+    color: #0796d6;
+}
+.name input {
+    border: none;
+    border-bottom: 2px solid #f7f7f7;
+}
+.surname{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.surname label{
+    color: #0796d6;
+}
+.surname input{
+    border: none;
+    border-bottom: 2px solid #f7f7f7;
+}
+.email{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.email label{
+    color: #0796d6;
+}
+.email input{
+    border: none;
+    border-bottom: 2px solid #f7f7f7;
+}
+.contactnumber{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.contactnumber label{
+    color: #0796d6;
+}
+.contactnumber input{
+    border: none;
+    border-bottom: 2px solid #f7f7f7;
+}
+.submit{
+    padding: 8px 12px 8px 12px;
+    border-radius: 16px;
+    border: none;
+    background-color: #0796d6;
+    color: white;
+    margin-top: 20px;
+}
+/* Together */
+.together{
+    position: absolute;
+    top: 940vh;
+    z-index: -1;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    left: 35vw;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+    gap: 10px;
+}
+.together-content{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.together-bottom{
+    border: 8px solid #0796d6;
+    width: 150px;
+}
+.together-content h1{
+    font-size: 50px;
+    color: #0796d6;
+}
+.connect{
+    margin-top: 30px;
+    padding: 8px 18px 8px 18px ;
+    border-radius: 16px;
+    border: none;
+    color: white;
+    background-color: #0796d6;
+    margin-bottom: 40px;
+}
+.connect:hover{
+    transition: 1s;
+    transform: scale(1.2);
+}
+/* footer */
+.footer-bodyat-home{
+    background-color: #0796d6;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    position:absolute;
+    z-index: -1;
+    top:980vh;
+}
+.footer-top{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 40px;
+}
+.Company-container{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.company-li{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    list-style: none;
+}
+.company-li a{
+    text-decoration: none;
+    color: white;
+}
+.sevices-container{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.sevices-li{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    list-style: none;
+}
+.sevices-li a{
+    text-decoration: none;
+    color: white;
+}
+.resources-container{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.resources-li{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    list-style: none;
+}
+.resources-li a{
+    text-decoration: none;
+    color: white;
+}
+.icons-li{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.facebook{
+    border: 1px solid white;
+    width: 25px ;
+    height: 25px;
+    padding: 8px;
+    border-radius: 50%;
+    color: white;
+    cursor: pointer;
+}
+.insta{
+    border: 1px solid white;
+    width: 25px ;
+    height: 25px;
+    padding: 8px;
+    border-radius: 50%;
+    color: white;
+    cursor: pointer;
+}
+.linked{
+    border: 1px solid white;
+    width: 25px ;
+    height: 25px;
+    padding: 8px;
+    border-radius: 50%;
+    color: white;
+    cursor: pointer;
+}
+.twitter{
+    border: 1px solid white;
+    width: 25px ;
+    height: 25px;
+    padding: 8px;
+    border-radius: 50%;
+    color: white;
+    cursor: pointer;
+}
+.footer-a:hover{
+    color: black;
+}
+.follow{
+    width: 200px;
+    height: 33px;
+    background: transparent;
+    border: none;
+    border: 1px solid white;
+    outline: none;
+    color:white;
+    border-radius: 16px;
+    cursor: pointer;
+}
+.footer-mid{
+    display: flex;
+    justify-content: space-around;
+    display: flex;
+}
+.usa{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+}
+.usa h4{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.uk{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+}
+.uk h4{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.canada{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+}
+.canada h4{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.border-bottom{
+    border: 1px solid white;
+}
+.copyright{
+    color: white;
+    text-align: center;
+    margin-bottom: 40px;
+}
